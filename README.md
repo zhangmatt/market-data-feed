@@ -52,16 +52,16 @@ timing. The metrics report includes `optimized_hot_path_allocations`.
 
 ## Latest Metrics
 
-Latest local `make metrics` result:
+Clean-clone `make metrics` result:
 
 ```text
 messages_processed: 1000000
-sustained_messages_per_sec: 7458257.09
-latency_median_ns: 83
-latency_p99_ns: 417
-latency_p99_9_ns: 709
+sustained_messages_per_sec: 6974639.65
+latency_median_ns: 84
+latency_p99_ns: 542
+latency_p99_9_ns: 3084
 optimized_hot_path_allocations: 0
-optimized_vs_baseline_speedup: 1.195x
+optimized_vs_baseline_speedup: 1.306x
 ```
 
 SPSC handoff is implemented but slower on this workload because decode is cheap
